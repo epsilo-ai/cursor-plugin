@@ -1,0 +1,26 @@
+{
+  "name": "epsilo",
+  "version": "1.0.0",
+  "description": "Ask about your retail media advertising in Epsilo: spend, ROAS, campaigns and marketplaces across Shopee, Lazada and TikTok Shop, plus how-to help for Epsilo One. Read-only.",
+  "author": {
+    "name": "Epsilo",
+    "email": "engineer@epsilo.ai",
+    "url": "https://epsilo.ai"
+  },
+  "homepage": "https://epsilo.ai",
+  "repository": "https://github.com/epsilo-ai/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "epsilo",
+    "retail-media",
+    "advertising",
+    "shopee",
+    "lazada",
+    "tiktok-shop",
+    "roas",
+    "analytics",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "primaryColor": "#111111"
+}
