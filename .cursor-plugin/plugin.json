@@ -1,7 +1,8 @@
 {
   "name": "epsilo",
+  "displayName": "Epsilo",
   "version": "1.0.0",
-  "description": "Ask about your retail media advertising in Epsilo: spend, ROAS, campaigns and marketplaces across Shopee, Lazada and TikTok Shop, plus how-to help for Epsilo One. Read-only.",
+  "description": "Ask about your ads across every ad network you connect to Epsilo: spend, ROAS, campaigns and products on Meta, TikTok, ChatGPT Ads, Shopee, Lazada and more. Read-only.",
   "author": {
     "name": "Epsilo",
     "email": "engineer@epsilo.ai",
